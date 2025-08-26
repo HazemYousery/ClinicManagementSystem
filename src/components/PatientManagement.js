@@ -1,6 +1,6 @@
 // src/components/PatientManagement.js
 import React, { useState } from 'react';
-import { addPatient, updatePatient, deletePatient } from '../utils/LocalStorage';
+import { addPatient, updatePatient, deletePatient,getPatients } from '../utils/LocalStorage';
 
 const PatientManagement = ({ patients, setPatients }) => {
   const [showModal, setShowModal] = useState(false);
